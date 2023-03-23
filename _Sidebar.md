@@ -1,2 +1,2 @@
-## Projeto de conclusão de curso
-## AWS Academy Cloud Architecting
+Projeto de conclusão de curso
+AWS Academy Cloud Architecting
